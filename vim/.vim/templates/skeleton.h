@@ -2,7 +2,7 @@
 # pragma once
 #endif
 #
-#if defined (_<<name>>_h_)
+#if !defined (_<<name>>_h_)
 # define _<<name>>_h_ 1
 
 /* ... */

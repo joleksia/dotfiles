@@ -55,7 +55,7 @@ extern "C" {
 # endif /* __cplusplus */
 #
 #endif /* _<<name>>_h_ */
-#
+
 #if defined (<<NAME>>_IMPLEMENTATION)
 # if !defined (_<<name>>_impl_h_)
 #  define _<<name>>_impl_h_ 1
